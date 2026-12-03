@@ -20,7 +20,7 @@
 
 ## Professional Summary
 
-Java and Elasticsearch/OpenSearch engineer with 10+ years in backend development, search infrastructure and technical support, plus recent hands-on leadership of a 40-person operation. I build practical automation — most recently agentic workflows with Claude Code — and I enjoy making systems measurable before optimising them.
+I build AI agents and automation that operations and support teams use every day, and I teach those teams to work with them. On my current contract I build Claude Code tools for a service desk: agents prepare the analysis and the change, a person approves every deployment, and production stays read-only for the AI. Before that I ran an e-shop fulfilment centre of about 40 people, where I put operational data into OpenSearch, built a stock-tracking tool the team used daily and trained about 10 colleagues in Claude Code. Behind this are 10+ years as a Java and Elasticsearch engineer and in technical support, three of them at Elastic.
 
 ## Experience
 
