@@ -36,7 +36,7 @@ Service desk tickets and integrations between business systems: Power Automate, 
 - Human checkpoints for analysis, failed builds and every deployment; production stays read-only for the AI
 - A review loop in which the tools propose improvements to themselves; 8 of 10 accepted after review
 
-### Doocan.com — Ostrava, Czechia
+### Dookan — Ostrava, Czechia
 
 **Head of fulfilment operations**
 Oct 2025 – Apr 2026 · full-time
