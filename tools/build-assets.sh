@@ -32,7 +32,7 @@ card() { # card <name> <kind> <kicker> <title> [sub]
   echo "assets/og/$1.png"
 }
 
-card cv cv "" "Marek Duciuc" "I put AI into e-commerce and logistics operations – in daily use by the team, measured against KPIs."
+card cv cv "" "Marek Duciuc" "I build AI agents and automation for operations and support teams, and teach the teams to use them."
 card case-studies case "Marek Duciuc" "Case studies" "AI put into daily use – in operations, support and software delivery."
 card doocan case "Case study" "AI in the daily operations of an e-commerce fulfilment centre"
 card tdd-flow case "Case study" "Disciplined agentic development: from requirement to pull request with AI agents"
