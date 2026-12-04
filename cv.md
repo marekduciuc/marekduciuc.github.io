@@ -1,6 +1,6 @@
 # CV -- Marek Duciuc
 
-**Headline:** AI enablement for e-commerce & logistics operations
+**Headline:** AI automation & agents for operations and support teams · build and enablement
 **Location:** Ostrava, Czechia (Central European Timezone)
 **Email:** marek.duciuc@gmail.com
 **Phone:** +420 734 638 943
@@ -8,7 +8,7 @@
 **GitHub:** https://github.com/marekduciuc
 **Website:** https://marekduciuc.github.io/
 
-**Availability:** open to new full-time contracts (EMEA, remote/hybrid) and one-day AI workshops for operations teams.
+**Availability:** open to full-time roles and contracts (EMEA, remote/hybrid) and one-day AI workshops for operations teams.
 
 **Case studies:**
 
