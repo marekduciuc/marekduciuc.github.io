@@ -44,6 +44,7 @@ Oct 2025 – Apr 2026 · full-time
 Management of day-to-day business operations of an e-shop fulfilment centre.
 
 - Leading a team of approx. 40 workers
+- Hiring warehouse workers
 - Personal development of subordinate managers and workers
 - Managing and developing relationships with suppliers
 - Logistics support of strategic expansion to Germany
@@ -228,7 +229,7 @@ Senior support engineer on the Pricefx project.
 - **Elasticsearch / OpenSearch — Beats:** Filebeat (built-in modules and custom ingest), Winlogbeat, Metricbeat
 - **Elasticsearch / OpenSearch — Security:** RBAC, role mapping via Active Directory, authentication & authorisation
 - **Elasticsearch / OpenSearch — Performance:** Rally benchmarking
-- **DevOps & tooling:** Docker, Kubernetes, GitLab pipelines, Ansible, SonarQube, Grafana (metrics & traces), GCP Datastore, Google Apps Script, Jira (incl. REST API), Confluence, Jitbit
+- **DevOps & tooling:** Docker, Kubernetes, GitLab pipelines, Ansible, SonarQube, Grafana (metrics & traces), GCP Datastore, Google Apps Script, Power Automate (integrations), Jira (incl. REST API), Confluence, Jitbit
 - **AI:** Claude Code, agentic workflows and automation, prompt engineering, LLM integration, AI-assisted development, internal AI enablement and training
 - **Leadership & business:** Team leading (up to 40 people), mentoring, people management, negotiation with partners, procurement, Agile adoption, technical training, WMS implementation, ABC analysis, KPI monitoring, operational analytics
 
